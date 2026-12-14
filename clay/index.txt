@@ -1,0 +1,37 @@
+1:"$Sreact.fragment"
+2:I[8320,["619","static/chunks/619-ba102abea3e3d0e4.js","486","static/chunks/486-4e48d852acd32d64.js","177","static/chunks/app/layout-341cc2d3cfb2d148.js"],"default"]
+3:I[1512,["619","static/chunks/619-ba102abea3e3d0e4.js","486","static/chunks/486-4e48d852acd32d64.js","177","static/chunks/app/layout-341cc2d3cfb2d148.js"],"default"]
+4:I[9766,[],""]
+5:I[8924,[],""]
+6:I[2619,["619","static/chunks/619-ba102abea3e3d0e4.js","558","static/chunks/app/clay/page-fc09aa7695184550.js"],""]
+7:I[8618,["619","static/chunks/619-ba102abea3e3d0e4.js","558","static/chunks/app/clay/page-fc09aa7695184550.js"],"default"]
+8:I[4431,[],"OutletBoundary"]
+a:I[5278,[],"AsyncMetadataOutlet"]
+c:I[4431,[],"ViewportBoundary"]
+e:I[4431,[],"MetadataBoundary"]
+f:"$Sreact.suspense"
+11:I[7150,[],""]
+:HL["/ten-styles/_next/static/media/17efc7caebbb6a73-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/79d9077e4fd7eddc-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/99dc19e540dbb87b-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/9da48a48bf6500f8-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/a232eff1671e69bb-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/b729ad8c86c7d641-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/e4efb0298547fad0-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/eeb85617593e17f4-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/f022b1629605b85c-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/fb66eb17bf011c3b-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/css/2a942b6d438b45fb.css","style"]
+:HL["/ten-styles/_next/static/media/047eb351a200daf2-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/074a2e369810402d-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/616b263b18c4d476-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/88858bca2290748b-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/cadda3865c3d59d2-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/media/f1429c53baafd0f0-s.p.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/ten-styles/_next/static/css/ce11a51698fff922.css","style"]
+0:{"P":null,"b":"xaUKexmD9X5GdahAeE_3N","p":"/ten-styles","c":["","clay",""],"i":false,"f":[[["",{"children":["clay",{"children":["__PAGE__",{}]}]},"$undefined","$undefined",true],["",["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/ten-styles/_next/static/css/2a942b6d438b45fb.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","html",null,{"lang":"ar","dir":"rtl","className":"__variable_ecdd51","children":["$","body",null,{"children":[["$","$L2",null,{}],["$","$L3",null,{"children":["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[[["$","title",null,{"children":"404: This page could not be found."}],["$","div",null,{"style":{"fontFamily":"system-ui,\"Segoe UI\",Roboto,Helvetica,Arial,sans-serif,\"Apple Color Emoji\",\"Segoe UI Emoji\"","height":"100vh","textAlign":"center","display":"flex","flexDirection":"column","alignItems":"center","justifyContent":"center"},"children":["$","div",null,{"children":[["$","style",null,{"dangerouslySetInnerHTML":{"__html":"body{color:#000;background:#fff;margin:0}.next-error-h1{border-right:1px solid rgba(0,0,0,.3)}@media (prefers-color-scheme:dark){body{color:#fff;background:#000}.next-error-h1{border-right:1px solid rgba(255,255,255,.3)}}"}}],["$","h1",null,{"className":"next-error-h1","style":{"display":"inline-block","margin":"0 20px 0 0","padding":"0 23px 0 0","fontSize":24,"fontWeight":500,"verticalAlign":"top","lineHeight":"49px"},"children":404}],["$","div",null,{"style":{"display":"inline-block"},"children":["$","h2",null,{"style":{"fontSize":14,"fontWeight":400,"lineHeight":"49px","margin":0},"children":"This page could not be found."}]}]]}]}]],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],{"children":["clay",["$","$1","c",{"children":[null,["$","$L4",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L5",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],{"children":["__PAGE__",["$","$1","c",{"children":[["$","div",null,{"data-experience":"clay","className":"__variable_804674","style":"$undefined","children":[["$","div",null,{"className":"mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-4 sm:px-6 text-hub-dim","children":[["$","$L6",null,{"href":"/","className":"group inline-flex items-center gap-2 text-[13px] transition-colors hover:text-hub-ink","children":[["$","svg",null,{"ref":"$undefined","xmlns":"http://www.w3.org/2000/svg","width":15,"height":15,"viewBox":"0 0 24 24","fill":"none","stroke":"currentColor","strokeWidth":2,"strokeLinecap":"round","strokeLinejoin":"round","className":"lucide lucide-arrow-right transition-transform group-hover:translate-x-0.5","aria-hidden":true,"children":[["$","path","1ays0h",{"d":"M5 12h14"}],["$","path","xquz4c",{"d":"m12 5 7 7-7 7"}],"$undefined"]}],"رجوع للبوابة"]}],["$","p",null,{"className":"text-[11px] uppercase tracking-[0.18em]","children":["07"," / ","Claymorphism"]}]]}],["$","$L7",null,{}]]}],[["$","link","0",{"rel":"stylesheet","href":"/ten-styles/_next/static/css/ce11a51698fff922.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]],["$","$L8",null,{"children":["$L9",["$","$La",null,{"promise":"$@b"}]]}]]}],{},null,false]},null,false]},null,false],["$","$1","h",{"children":[null,[["$","$Lc",null,{"children":"$Ld"}],["$","meta",null,{"name":"next-size-adjust","content":""}]],["$","$Le",null,{"children":["$","div",null,{"hidden":true,"children":["$","$f",null,{"fallback":null,"children":"$L10"}]}]}]]}],false]],"m":"$undefined","G":["$11",[]],"s":false,"S":true}
+d:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#0c0c0e"}]]
+9:null
+12:I[622,[],"IconMark"]
+b:{"metadata":[["$","title","0",{"children":"07 — Claymorphism · آلة حاسبة"}],["$","meta","1",{"name":"description","content":"بوابة تفاعلية تحتوي عشر تجارب تصميم مستقلة، كل واحدة بأسلوبها وخطوطها وأداة تعمل فعلاً."}],["$","link","2",{"rel":"icon","href":"/ten-styles/icon.svg?84c42d1e9996e54b","type":"image/svg+xml","sizes":"any"}],["$","$L12","3",{}]],"error":null,"digest":"$undefined"}
+10:"$b:metadata"
